@@ -34,6 +34,16 @@ A modern, full-stack e-commerce product management application built with the ME
 - **MongoDB** - NoSQL database
 - **Mongoose** - MongoDB object modeling
 
+## 🎨 Live Demo
+
+🌐 **Check out the live application:** [Product Store Demo](https://product-store-rishi.onrender.com/)
+
+### Quick Preview
+- Browse products in a beautiful, responsive interface
+- Create, update, and delete products in real-time
+- Experience smooth dark/light mode switching
+- Test full CRUD functionality
+
 ## 🚀 Quick Start
 
 ### Prerequisites
@@ -156,10 +166,6 @@ POST /api/products
 }
 ```
 
-## 🎨 Live Demo
-
-Check out the live application: [Product Store Demo](https://your-deployed-app-url.com)
-
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
@@ -169,10 +175,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 🙏 Acknowledgments
 
